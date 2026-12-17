@@ -1,7 +1,7 @@
 title: Wax Sketch Privacy Policy & Support
 app: Wax Sketch
 ---
-<b>Last updated:</b> Aug 16, 2026
+<b>Last updated:</b> Dec 17, 2026
 
 Wax Sketch is a draw-your-own-ramps physics golf game, made by [Siempi AG](https://siempi.ch) (Switzerland). This page covers both <b>support</b> and our <b>privacy policy</b>.
 
@@ -61,7 +61,7 @@ Tap the <b>?</b> button in the top-left of the main menu to reopen How to Play a
 
 ### Where is my data stored? Do you see it?
 
-On your device only. Wax Sketch has no account and no server — we cannot see your progress. See the Privacy Policy below.
+On your device only. Wax Sketch has no account and never uploads your progress — we cannot see it. The only thing it downloads is the latest set of holes. See the Privacy Policy below.
 
 ### How do I delete everything?
 
@@ -71,7 +71,7 @@ Delete the app from your iPhone. That removes all Wax Sketch data from your devi
 
 ## The short version
 
-Wax Sketch does not collect, store, or sell any of your personal data. There is no Wax Sketch account, no Wax Sketch server, and no analytics. The app makes <b>no network requests at all</b>.
+Wax Sketch does not collect, store, or sell any of your personal data. There is no Wax Sketch account and no analytics. The only network request the app makes is to <b>download the latest holes</b> when you open it. That request sends nothing about you or your game.
 
 ## What Wax Sketch does <b>not</b> collect
 
@@ -80,6 +80,14 @@ Wax Sketch does not collect, store, or sell any of your personal data. There is 
 - We do not use analytics, tracking, advertising, or crash-reporting services.
 - We do not include third-party SDKs that send your data anywhere.
 - We have no servers that receive your personal data, because Wax Sketch never sends any.
+
+## Downloading new holes
+
+When you open Wax Sketch, it checks for the latest set of holes and downloads it if one is available. The holes are a public file hosted on <b>Google Cloud Firestore</b>, a Google service. The request is a plain download: it carries no account, no device or advertising identifier, and none of your progress, drawings, or settings.
+
+As with any download from the internet, Google's servers see your device's IP address and basic technical details of the request (such as the time) so they can deliver the file. We do not use this to identify or track you, and we do not combine it with anything else. Google's handling of it is governed by [Google's Privacy Policy](https://policies.google.com/privacy).
+
+The downloaded holes are saved on your device. If you are offline or the download fails, the game keeps the holes it already has, including the full set built into the app, so it always works without a connection.
 
 ## What stays on your device
 
@@ -111,7 +119,7 @@ Wax Sketch is rated 4+ and does not collect personal data from anyone, including
 
 ## Your rights
 
-Because Wax Sketch does not collect or process personal data on any server, there is no personal data for us to access, correct, export, or delete on your behalf — there is nothing held outside your own device. The data the app stores locally is fully under your control: change it in the app, or uninstall to remove everything.
+Because Wax Sketch does not collect or keep personal data on any server, there is no personal data for us to access, correct, export, or delete on your behalf — there is nothing held outside your own device. The data the app stores locally is fully under your control: change it in the app, or uninstall to remove everything.
 
 If you are in the EU, EEA, UK, or Switzerland, applicable data-protection laws (GDPR and the Swiss FADP) give you rights over your personal data. Since Wax Sketch holds none, those rights are satisfied by the on-device controls described above. You can still contact us with any question.
 
@@ -127,4 +135,4 @@ Questions about this policy or about privacy in Wax Sketch:
 
 ---
 
-<i>Wax Sketch is a game. It collects nothing, sends nothing, and works entirely offline.</i>
+<i>Wax Sketch is a game. It collects nothing about you, downloads only new holes, and works fully offline.</i>
